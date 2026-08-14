@@ -1,0 +1,44 @@
+/* E-Voting OSIS - Tailwind CSS Stylesheet */
+
+@layer utilities {
+    /* Particles background positioning */
+    #particles-js {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        z-index: 0;
+        pointer-events: none;
+    }
+
+    /* Tab active state */
+    .tab-btn.active {
+        background: linear-gradient(135deg, #6366f1, #8b5cf6) !important;
+        color: #ffffff !important;
+        box-shadow: 0 4px 15px rgba(99, 102, 241, 0.35) !important;
+    }
+
+    /* Modal active state */
+    .modal-backdrop.active {
+        opacity: 1 !important;
+        pointer-events: auto !important;
+    }
+
+    .modal-backdrop.active .modal {
+        transform: scale(1) !important;
+    }
+
+    /* Alert states */
+    .alert-success {
+        background: rgba(16, 185, 129, 0.15) !important;
+        border: 1px solid rgba(16, 185, 129, 0.3) !important;
+        color: #10b981 !important;
+    }
+
+    .alert-error {
+        background: rgba(244, 63, 94, 0.15) !important;
+        border: 1px solid rgba(244, 63, 94, 0.3) !important;
+        color: #f43f5e !important;
+    }
+}
